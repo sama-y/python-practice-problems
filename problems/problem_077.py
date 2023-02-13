@@ -21,7 +21,7 @@ import math
 
 
 class Circle:
-    def __innit__(self, radius):
+    def __init__(self, radius):
         if radius < 0:
             self.radius = radius
         raise ValueError
