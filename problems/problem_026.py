@@ -12,5 +12,8 @@
 #     and less than 70
 #   * An "F" for any other average
 
+
+# would you have to say "in values" after "A" and "25"?
+# how to shorten a line of code?
 def calculate_grade(values):
-    pass
+    if "A" >= "90"

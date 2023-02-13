@@ -24,6 +24,27 @@
 # class BankAccount
     # method initializer(self, balance)
         # self.balance = balance
+class BankAccount:
+    def __init__(self, balance):
+        self.balance + balance
+
+    def get_balance(self):
+        return self.balance
+
+    def deposit(self, amount):
+        #self.balance = self.balance + amount
+        self.balance += amount
+        return "You have deposited " + amount ". Your Current Balance is" + self.balance
+
+    def withdraw(self, amount):
+        self.balance -= amount
+        return "You have deposited " + amount ". Your Current Balance is " + self.balance
+account = BankAccount(100)
+
+print(account.get_balance()) # prints 100
+
+print(account.withdraw(50))
+print(account.withdraw(50))
 
     # method get_balance(self)
         # returns the balance

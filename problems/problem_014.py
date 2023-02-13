@@ -10,5 +10,10 @@
 # Write out some pseudocode before trying to solve the
 # problem to get a good feel for how to solve it.
 
+# how to shorten line 16?
+
 def can_make_pasta(ingredients):
-    pass
+    if "flour" in ingredients and "eggs" in ingredients and "oil" in ingredients:
+        return True
+    else:
+        return False

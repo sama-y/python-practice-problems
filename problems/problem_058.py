@@ -22,3 +22,14 @@
 #
 # You may want to look up the ".strip()" method for the string.
 
+def group_cities_by_state(city_list):
+    # result_list = []
+    state_dict = {}
+    for city in city_list:
+        split_city = city.split(",")
+        print("split", split_city)
+        if state not in state_dict:
+            state_dict[state] = []
+        state_dict[state].append(split_city[0])
+
+print(group_cities_by_state)["Cleveland, OH", "Columbus, OH", "Chicago", "IL"]

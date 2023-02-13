@@ -19,6 +19,28 @@
 
 import math
 
+
+class Circle:
+    def __innit__(self, radius):
+        if radius < 0:
+            self.radius = radius
+        raise ValueError
+        return
+
+    def calculate_perimeter(self):
+        return 2 * math.pi * self.radius
+
+    def calculate_area(self):
+        return math.pi * (self.radius * self.radius)
+
+
+circle = Circle(10)
+print(circle.calculate_perimeter())
+print(circle.calculate_area())
+
+
+
+
 # class Circle
     # method initializer with radius
         # if radius is less than 0

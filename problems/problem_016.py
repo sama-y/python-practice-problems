@@ -4,3 +4,6 @@
 
 def is_inside_bounds(x, y):
     pass
+    print(5 < 10)
+    print(5 > 0)
+    0 < 5 < 10

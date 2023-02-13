@@ -6,5 +6,14 @@
 #   * If it is not a workday, the list needs to contain
 #     "surfboard"
 
+# wait did i do this right? lol....
+# would i print in line 18?
+# if not, when would it be nessesary? when it's in the requirements?
+
 def gear_for_day(is_workday, is_sunny):
-    pass
+    if not is_sunny and is_workday:
+        return "umbrella"
+    elif is_workday:
+        return "laptop"
+    elif not is_workday:
+        return "surfboard"

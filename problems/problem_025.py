@@ -7,4 +7,11 @@
 #
 
 def calculate_sum(values):
-    pass
+    if len(values) == 0:
+        return None
+    sum = 0
+    for numbers in values:
+        sum = sum + numbers
+    return sum
+
+    print(calculate_sum([1, 3, 5, 6]))

@@ -10,4 +10,11 @@
 # problem to get a good feel for how to solve it.
 
 def can_skydive(age, has_consent_form):
-    pass
+    if age >= 18 or has_consent_form:
+        return True
+    else:
+        return False
+
+
+result = can_skydive(15, False)
+print(result)

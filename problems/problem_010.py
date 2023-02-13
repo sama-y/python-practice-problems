@@ -11,4 +11,11 @@
 # problem to get a good feel for how to solve it.
 
 def is_divisible_by_3(number):
-    pass
+    if number % 3 == 0:
+        return "fizz"
+    else:
+        return number
+
+
+result = is_divisible_by_3(5)
+print(result)
